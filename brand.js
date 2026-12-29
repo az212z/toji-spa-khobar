@@ -1,0 +1,1 @@
+window.BRAND={"slug": "toji-spa-khobar", "latin": "TŌJI", "primary": "#183539", "paper": "#f5f2e8", "accent": "#974531", "font": "Brand", "services": ["سبا الرأس", "المساج", "العناية بالوجه", "فن الأظافر"], "name": "توجي سبا", "wa": "https://api.whatsapp.com/send?phone=966537966990"};
